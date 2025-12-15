@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/simplehouse/static/css/main.8d6f607c.css",
+    "main.js": "/simplehouse/static/js/main.0d362186.js",
+    "static/js/453.73dcb504.chunk.js": "/simplehouse/static/js/453.73dcb504.chunk.js",
+    "static/media/simple-house-01.jpg": "/simplehouse/static/media/simple-house-01.78a971b899af42363545.jpg",
+    "static/media/about-05.jpg": "/simplehouse/static/media/about-05.0ca88727177d99976b02.jpg",
+    "static/media/last-about-section.jpg": "/simplehouse/static/media/last-about-section.498a1ded8ec7064cf0ed.jpg",
+    "static/media/lastSection.jpg": "/simplehouse/static/media/lastSection.9c1c96ec10cd1d930720.jpg",
+    "index.html": "/simplehouse/index.html",
+    "main.8d6f607c.css.map": "/simplehouse/static/css/main.8d6f607c.css.map",
+    "main.0d362186.js.map": "/simplehouse/static/js/main.0d362186.js.map",
+    "453.73dcb504.chunk.js.map": "/simplehouse/static/js/453.73dcb504.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8d6f607c.css",
+    "static/js/main.0d362186.js"
+  ]
+}
